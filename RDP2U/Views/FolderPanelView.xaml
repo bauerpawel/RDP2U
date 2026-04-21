@@ -1,0 +1,40 @@
+<UserControl x:Class="RDP2U.Views.FolderPanelView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:RDP2U.ViewModels">
+    <UserControl.Resources>
+        <DataTemplate DataType="{x:Type vm:AllFoldersItem}">
+            <TextBlock Text="{DynamicResource Folder.All}" FontSize="13" Padding="2"/>
+        </DataTemplate>
+        <HierarchicalDataTemplate DataType="{x:Type vm:ConnectionFolderViewModel}"
+                                  ItemsSource="{Binding SubFolders}">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="📁 " FontSize="13"/>
+                <TextBlock Text="{Binding Name}" FontSize="13"/>
+            </StackPanel>
+        </HierarchicalDataTemplate>
+    </UserControl.Resources>
+
+    <TreeView x:Name="FolderTree"
+              ItemsSource="{Binding RootItems}"
+              SelectedItemChanged="FolderTree_SelectedItemChanged"
+              ContextMenuOpening="FolderTree_ContextMenuOpening"
+              AllowDrop="True"
+              PreviewMouseLeftButtonDown="FolderTree_PreviewMouseLeftButtonDown"
+              PreviewMouseMove="FolderTree_PreviewMouseMove"
+              Drop="FolderTree_Drop">
+        <TreeView.ContextMenu>
+            <ContextMenu x:Name="FolderContextMenu">
+                <MenuItem Header="{DynamicResource Folder.NewSubfolder}" Click="NewSubfolder_Click"/>
+                <MenuItem Header="{DynamicResource Folder.Rename}" Click="Rename_Click"/>
+                <Separator/>
+                <MenuItem Header="{DynamicResource Folder.Delete}" Click="Delete_Click"/>
+            </ContextMenu>
+        </TreeView.ContextMenu>
+        <TreeView.ItemContainerStyle>
+            <Style TargetType="TreeViewItem">
+                <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay, FallbackValue=True}"/>
+            </Style>
+        </TreeView.ItemContainerStyle>
+    </TreeView>
+</UserControl>

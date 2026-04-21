@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RDP2U.Tests/RDP2U.Tests.csproj" />
+  <Project Path="RDP2U/RDP2U.csproj" />
+</Solution>

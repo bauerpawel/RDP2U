@@ -1,0 +1,105 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- Menu -->
+    <sys:String x:Key="Menu.File">Plik</sys:String>
+    <sys:String x:Key="Menu.File.NewConnection">+ Połączenie</sys:String>
+    <sys:String x:Key="Menu.File.NewFolder">+ Folder</sys:String>
+    <sys:String x:Key="Menu.File.Close">Zamknij</sys:String>
+    <sys:String x:Key="Menu.View">Widok</sys:String>
+    <sys:String x:Key="Menu.View.List">≡ Lista</sys:String>
+    <sys:String x:Key="Menu.View.Tiles">⊞ Kafelki</sys:String>
+    <sys:String x:Key="Menu.Settings">Ustawienia</sys:String>
+    <sys:String x:Key="Menu.Settings.Import">Importuj konfigurację</sys:String>
+    <sys:String x:Key="Menu.Settings.Export">Eksportuj konfigurację</sys:String>
+    <sys:String x:Key="Menu.Settings.ChangePassword">Zmień hasło szyfrowania</sys:String>
+    <sys:String x:Key="Menu.Settings.ManageTags">Zarządzaj tagami...</sys:String>
+    <sys:String x:Key="Menu.Settings.Language">Język</sys:String>
+    <sys:String x:Key="Menu.Settings.Debug">Tryb debug</sys:String>
+    <sys:String x:Key="Lang.Polish">Polski</sys:String>
+    <sys:String x:Key="Lang.English">Angielski</sys:String>
+    <!-- Panel połączeń -->
+    <sys:String x:Key="Search.Placeholder">🔍 Szukaj...</sys:String>
+    <sys:String x:Key="Col.Name">Nazwa</sys:String>
+    <sys:String x:Key="Col.Username">Użytkownik</sys:String>
+    <sys:String x:Key="Col.Notes">Notatki</sys:String>
+    <sys:String x:Key="Col.Tags">Tagi</sys:String>
+    <sys:String x:Key="Ctx.Connect">Połącz</sys:String>
+    <sys:String x:Key="Ctx.Edit">Edytuj</sys:String>
+    <sys:String x:Key="Ctx.Delete">Usuń</sys:String>
+    <!-- Dialog edycji -->
+    <sys:String x:Key="Edit.Title">Edytuj połączenie</sys:String>
+    <sys:String x:Key="Edit.Name">Nazwa:</sys:String>
+    <sys:String x:Key="Edit.Host">Host:</sys:String>
+    <sys:String x:Key="Edit.Port">Port:</sys:String>
+    <sys:String x:Key="Edit.Username">Użytkownik:</sys:String>
+    <sys:String x:Key="Edit.Password">Hasło:</sys:String>
+    <sys:String x:Key="Edit.Domain">Domena (opcjonalnie):</sys:String>
+    <sys:String x:Key="Edit.Notes">Notatki:</sys:String>
+    <sys:String x:Key="Edit.Tags">Tagi:</sys:String>
+    <sys:String x:Key="Btn.Save">Zapisz</sys:String>
+    <sys:String x:Key="Btn.Cancel">Anuluj</sys:String>
+    <!-- Panel folderów -->
+    <sys:String x:Key="Folder.All">🌐 Wszystkie</sys:String>
+    <sys:String x:Key="Folder.NewSubfolder">Nowy podfolder</sys:String>
+    <sys:String x:Key="Folder.Rename">Zmień nazwę</sys:String>
+    <sys:String x:Key="Folder.Delete">Usuń</sys:String>
+    <!-- Dialog hasła głównego -->
+    <sys:String x:Key="Master.Title">RDP2U — Odblokuj</sys:String>
+    <sys:String x:Key="Master.Prompt">Podaj master hasło:</sys:String>
+    <sys:String x:Key="Master.Remember">Zapamiętaj hasło (Windows Credential Manager)</sys:String>
+    <sys:String x:Key="Master.Unlock">Odblokuj</sys:String>
+    <!-- Wiadomości (code-behind) -->
+    <sys:String x:Key="Msg.Confirm">Potwierdzenie</sys:String>
+    <sys:String x:Key="Msg.Error">Błąd</sys:String>
+    <sys:String x:Key="Msg.Success">Sukces</sys:String>
+    <sys:String x:Key="Msg.DeleteFolder">Usunąć folder '{0}' wraz z zawartością?</sys:String>
+    <sys:String x:Key="Msg.DeleteConnection">Usunąć '{0}'?</sys:String>
+    <sys:String x:Key="Msg.ImportStrategy">Zastąpić całą konfigurację? Kliknij Nie aby scalić.</sys:String>
+    <sys:String x:Key="Msg.ImportStrategyTitle">Strategia importu</sys:String>
+    <sys:String x:Key="Msg.ImportError">Błąd importu: {0}</sys:String>
+    <sys:String x:Key="Msg.ExportDone">Eksport zakończony.</sys:String>
+    <sys:String x:Key="Msg.ExportPasswords">Eksportować z hasłami?</sys:String>
+    <sys:String x:Key="Msg.Export">Eksport</sys:String>
+    <sys:String x:Key="Msg.PasswordMismatch">Hasła nie są zgodne.</sys:String>
+    <sys:String x:Key="Msg.PasswordEmpty">Hasło nie może być puste.</sys:String>
+    <sys:String x:Key="Msg.PasswordChanged">Hasło zostało zmienione.</sys:String>
+    <sys:String x:Key="Msg.ValidationError">Nazwa i host są wymagane.</sys:String>
+    <sys:String x:Key="Msg.ValidationTitle">Błąd walidacji</sys:String>
+    <!-- Dynamiczne dialogi -->
+    <sys:String x:Key="Dlg.ImportPassword">Hasło importu</sys:String>
+    <sys:String x:Key="Dlg.ExportPassword">Hasło eksportu</sys:String>
+    <sys:String x:Key="Dlg.NewPassword">Nowe hasło:</sys:String>
+    <sys:String x:Key="Dlg.ConfirmPassword">Potwierdź nowe hasło:</sys:String>
+    <sys:String x:Key="Dlg.ChangeTitle">Zmień hasło szyfrowania</sys:String>
+    <sys:String x:Key="Dlg.ChangeBtn">Zmień</sys:String>
+    <sys:String x:Key="Dlg.TagsTitle">Zarządzaj tagami</sys:String>
+    <sys:String x:Key="Dlg.TagsAdd">Dodaj</sys:String>
+    <sys:String x:Key="Dlg.RenameTitle">Zmień nazwę folderu</sys:String>
+    <sys:String x:Key="Dlg.RenameOk">OK</sys:String>
+    <!-- Okno ustawień -->
+    <sys:String x:Key="Settings.Title">Ustawienia</sys:String>
+    <sys:String x:Key="Settings.Tab.General">Ogólne</sys:String>
+    <sys:String x:Key="Settings.Tab.Data">Dane</sys:String>
+    <sys:String x:Key="Settings.Tab.Certificate">Certyfikat</sys:String>
+    <sys:String x:Key="Settings.Language.Label">Język:</sys:String>
+    <sys:String x:Key="Menu.Settings.Open">Ustawienia...</sys:String>
+    <!-- Zakładka Certyfikat -->
+    <sys:String x:Key="Cert.StatusNone">Brak aktywnego certyfikatu. Pliki RDP nie będą podpisane.</sys:String>
+    <sys:String x:Key="Cert.StatusActive">Wydawca: {0}, ważny do: {1}</sys:String>
+    <sys:String x:Key="Cert.Generate">Generuj certyfikat...</sys:String>
+    <sys:String x:Key="Cert.Export">Eksportuj (.pfx)...</sys:String>
+    <sys:String x:Key="Cert.Import">Importuj (.pfx)...</sys:String>
+    <sys:String x:Key="Cert.Remove">Usuń certyfikat</sys:String>
+    <sys:String x:Key="Cert.PublisherName">Nazwa wydawcy:</sys:String>
+    <sys:String x:Key="Cert.GenerateTitle">Generuj certyfikat</sys:String>
+    <sys:String x:Key="Cert.ExportTitle">Eksportuj certyfikat</sys:String>
+    <sys:String x:Key="Cert.ImportTitle">Importuj certyfikat</sys:String>
+    <sys:String x:Key="Cert.Password">Hasło (.pfx):</sys:String>
+    <sys:String x:Key="Cert.GeneratedOk">Certyfikat został wygenerowany i zainstalowany.</sys:String>
+    <sys:String x:Key="Cert.ExportedOk">Certyfikat wyeksportowany.</sys:String>
+    <sys:String x:Key="Cert.ImportedOk">Certyfikat zaimportowany i zainstalowany.</sys:String>
+    <sys:String x:Key="Cert.ConfirmRemove">Usunąć konfigurację certyfikatu? Certyfikat pozostanie w magazynie Windows.</sys:String>
+    <sys:String x:Key="Cert.ErrorTitle">Błąd certyfikatu</sys:String>
+    <sys:String x:Key="Cert.SigningInfo">Podpisywanie plików RDP z tym certyfikatem eliminuje ostrzeżenie „Unknown publisher" w mstsc.</sys:String>
+</ResourceDictionary>

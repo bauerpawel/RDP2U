@@ -1,0 +1,75 @@
+<Window x:Class="RDP2U.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource Settings.Title}"
+        Width="520" SizeToContent="Height" MaxHeight="600"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <TabControl Margin="4">
+
+        <!-- ── Ogólne ──────────────────────────────── -->
+        <TabItem Header="{DynamicResource Settings.Tab.General}">
+            <StackPanel Margin="16" Width="460">
+                <TextBlock Text="{DynamicResource Settings.Language.Label}"
+                           FontWeight="SemiBold" Margin="0,0,0,6"/>
+                <RadioButton x:Name="LangPl"
+                             Content="{DynamicResource Lang.Polish}"
+                             GroupName="Lang" Click="LangPl_Click" Margin="0,0,0,4"/>
+                <RadioButton x:Name="LangEn"
+                             Content="{DynamicResource Lang.English}"
+                             GroupName="Lang" Click="LangEn_Click" Margin="0,0,0,12"/>
+                <CheckBox x:Name="DebugCheck"
+                          Content="{DynamicResource Menu.Settings.Debug}"
+                          Click="Debug_Click"/>
+            </StackPanel>
+        </TabItem>
+
+        <!-- ── Dane ───────────────────────────────── -->
+        <TabItem Header="{DynamicResource Settings.Tab.Data}">
+            <StackPanel Margin="16" Width="460">
+                <Button Content="{DynamicResource Menu.Settings.Import}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="Import_Click" Margin="0,0,0,8"/>
+                <Button Content="{DynamicResource Menu.Settings.Export}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="Export_Click" Margin="0,0,0,16"/>
+                <Separator Margin="0,0,0,16"/>
+                <Button Content="{DynamicResource Menu.Settings.ChangePassword}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="ChangePassword_Click" Margin="0,0,0,8"/>
+                <Button Content="{DynamicResource Menu.Settings.ManageTags}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="ManageTags_Click"/>
+            </StackPanel>
+        </TabItem>
+
+        <!-- ── Certyfikat ─────────────────────────── -->
+        <TabItem Header="{DynamicResource Settings.Tab.Certificate}">
+            <StackPanel Margin="16" Width="460">
+                <TextBlock Text="{DynamicResource Cert.SigningInfo}"
+                           TextWrapping="Wrap" Margin="0,0,0,12" Foreground="#555"/>
+                <Border BorderBrush="#CCC" BorderThickness="1"
+                        CornerRadius="3" Padding="10" Margin="0,0,0,16">
+                    <TextBlock x:Name="CertStatus"
+                               Text="{Binding StatusText}"
+                               TextWrapping="Wrap"/>
+                </Border>
+                <Button Content="{DynamicResource Cert.Generate}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="CertGenerate_Click" Margin="0,0,0,8"/>
+                <Button Content="{DynamicResource Cert.Export}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        IsEnabled="{Binding HasCertificate}"
+                        Click="CertExport_Click" Margin="0,0,0,8"/>
+                <Button Content="{DynamicResource Cert.Import}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        Click="CertImport_Click" Margin="0,0,0,8"/>
+                <Button Content="{DynamicResource Cert.Remove}"
+                        HorizontalAlignment="Left" MinWidth="220"
+                        IsEnabled="{Binding HasCertificate}"
+                        Click="CertRemove_Click"/>
+            </StackPanel>
+        </TabItem>
+
+    </TabControl>
+</Window>
